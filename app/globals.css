@@ -1,26 +1,47 @@
 @import "tailwindcss";
+@config "../tailwind.config.ts";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme { --color-brand-emerald: #0E9B6C; --color-brand-emeraldLight: #17C98A; --color-brand-charcoal: #202624; --color-brand-charcoalDark: #1A211F; }/* Add these to your existing app/globals.css (below the @tailwind / @import lines) */
+
+@keyframes trace-sweep {
+  0%, 100% { stroke-dashoffset: 0; }
+  50% { stroke-dashoffset: -8; }
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.animate-trace {
+  animation: trace-sweep 2.4s ease-in-out infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@media (prefers-reduced-motion: reduce) {
+  .animate-trace {
+    animation: none;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Add these to your existing app/globals.css (below the @tailwind / @import lines) */
+
+@keyframes trace-sweep {
+  0%, 100% { stroke-dashoffset: 0; }
+  50% { stroke-dashoffset: -8; }
+}
+
+.animate-trace {
+  animation: trace-sweep 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-trace {
+    animation: none;
+  }
+}
+
+/* Smooth scrolling for anchor/nav transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

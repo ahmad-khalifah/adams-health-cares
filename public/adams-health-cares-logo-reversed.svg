@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 260" width="1500" height="260">
+  <title>Adams Health Cares — Reversed</title>
+  <g transform="translate(20,30)">
+    <path d="M34,172 L100,28 L166,172" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M66,120 L90,120 L100,98 L110,120 L134,120" fill="none" stroke="#17C98A" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+  <text x="270" y="172" font-family="'Instrument Sans','Inter','Helvetica Neue',Arial,sans-serif" font-size="112" font-weight="700" letter-spacing="-1">
+    <tspan fill="#FFFFFF">Adams Health </tspan><tspan fill="#17C98A">Cares</tspan>
+  </text>
+</svg>
