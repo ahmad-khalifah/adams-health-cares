@@ -23,7 +23,7 @@ export default function NetworkPage() {
           </h1>
           
           <p className="text-lg sm:text-xl text-mist leading-relaxed font-light max-w-2xl mx-auto">
-            Our outpatient clinics, diagnostic laboratories, dental offices, and pharmacies operate on a single unified digital backbone—ensuring your care is seamless across every touchpoint.
+            Our outpatient clinics, diagnostic laboratories, dental offices, and pharmacies operate on a single unified digital backbone ensuring your care is seamless across every touchpoint.
           </p>
         </div>
       </section>

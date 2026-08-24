@@ -30,22 +30,22 @@ export default function Home() {
 
 function Hero() {
   return (
-    <section className="relative bg-brand-charcoalDark overflow-hidden pt-32 sm:pt-40 pb-20 sm:pb-32 px-4 sm:px-6 md:px-10">
+    <section className="relative bg-white overflow-hidden pt-32 sm:pt-40 pb-20 sm:pb-32 px-4 sm:px-6 md:px-10">
       <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_top_right,_rgba(5,150,105,0.05),_transparent_50%)]" />
       
       <div className="relative max-w-5xl mx-auto text-center">
         
-        <p className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-brand-emeraldLight font-semibold mb-6 sm:mb-8">
+        <p className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-6 sm:mb-8">
           Integrated Healthcare Delivery
         </p>
         
-        <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-white leading-[1.1] tracking-tight mb-6 sm:mb-8 max-w-4xl mx-auto">
+        <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-brand-charcoal leading-[1.1] tracking-tight mb-6 sm:mb-8 max-w-4xl mx-auto">
           Driven by technology, <br className="hidden sm:block" /> built for{" "}
           <span className="text-brand-emerald">patient care.</span>
         </h1>
         
-        <p className="text-base sm:text-lg md:text-xl text-white/60 leading-relaxed max-w-3xl mx-auto mb-10 sm:mb-12 font-light">
-          We operate modern outpatient clinics, diagnostic laboratories, dental offices, and pharmacy dispensaries—all powered by our proprietary, offline-resilient healthcare operating system.
+        <p className="text-base sm:text-lg md:text-xl text-mist leading-relaxed max-w-3xl mx-auto mb-10 sm:mb-12 font-light">
+          We operate modern outpatient clinics, diagnostic laboratories, dental offices, and pharmacy dispensaries all powered by our proprietary, offline resilient healthcare operating system.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
@@ -57,10 +57,10 @@ function Hero() {
           </Link>
           <Link
             href="/book"
-            className="group w-full sm:w-auto text-center px-8 py-4 bg-white/5 text-white font-medium rounded-lg hover:bg-white/10 transition-all duration-300 flex items-center justify-center gap-2"
+            className="group w-full sm:w-auto text-center px-8 py-4 border border-line text-brand-charcoal font-medium rounded-lg hover:border-brand-charcoal/30 hover:bg-zinc-50 transition-all duration-300 flex items-center justify-center gap-2"
           >
             Book a Consultation
-            <ChevronRight className="w-4 h-4 text-white/70 group-hover:text-white group-hover:translate-x-1 transition-all" />
+            <ChevronRight className="w-4 h-4 text-brand-charcoal/70 group-hover:text-brand-charcoal group-hover:translate-x-1 transition-all" />
           </Link>
         </div>
       </div>
@@ -76,25 +76,25 @@ function IntegratedServices() {
       title: "Outpatient Clinics",
       focus: "General & Specialist Care",
       desc: "Expert general practice, specialist consultations, chronic disease management, and preventive clinical care.",
-      icon: <Stethoscope className="w-6 h-6 text-brand-charcoal" />
+      icon: <Stethoscope className="w-6 h-6 text-brand-emerald" />
     },
     {
       title: "Diagnostic Laboratories",
       focus: "Fast, Precise Testing",
-      desc: "High-throughput diagnostic labs providing accurate pathology, routine blood work, and rapid results.",
-      icon: <Microscope className="w-6 h-6 text-brand-charcoal" />
+      desc: "High throughput diagnostic labs providing accurate pathology, routine blood work, and rapid results.",
+      icon: <Microscope className="w-6 h-6 text-brand-emerald" />
     },
     {
       title: "Dental Offices",
       focus: "Complete Oral Health",
       desc: "Comprehensive dental services from preventive cleanings to restorative procedures in modern clinical suites.",
-      icon: <Activity className="w-6 h-6 text-brand-charcoal" />
+      icon: <Activity className="w-6 h-6 text-brand-emerald" />
     },
     {
       title: "Pharmacy Services",
       focus: "Trusted Dispensing",
       desc: "Fully stocked dispensaries providing authentic medications, prescription reviews, and clinical advice.",
-      icon: <Pill className="w-6 h-6 text-brand-charcoal" />
+      icon: <Pill className="w-6 h-6 text-brand-emerald" />
     }
   ];
 
@@ -112,17 +112,17 @@ function IntegratedServices() {
 
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
           {services.map((s) => (
-            <div key={s.title} className="bg-white p-8 sm:p-10 rounded-2xl border border-line shadow-sm hover:shadow-md transition-shadow">
-              <div className="w-12 h-12 bg-zinc-50 border border-line rounded-xl flex items-center justify-center mb-6">
+            <div key={s.title} className="bg-brand-emerald p-8 sm:p-10 rounded-2xl shadow-md hover:shadow-lg transition-shadow">
+              <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
                 {s.icon}
               </div>
-              <h3 className="font-display text-2xl font-semibold text-brand-charcoal mb-2">
+              <h3 className="font-display text-2xl font-semibold text-white mb-2">
                 {s.title}
               </h3>
-              <p className="font-mono text-xs tracking-wide text-brand-emerald font-medium mb-4 uppercase">
+              <p className="font-mono text-xs tracking-wide text-white/90 font-medium mb-4 uppercase">
                 {s.focus}
               </p>
-              <p className="text-brand-charcoal/70 leading-relaxed text-base sm:text-lg font-light">
+              <p className="text-white/80 leading-relaxed text-base sm:text-lg font-light">
                 {s.desc}
               </p>
             </div>
@@ -138,18 +138,18 @@ function IntegratedServices() {
 function DigitalBackbone() {
   const features = [
     {
-      title: "Offline-Resilient System",
+      title: "Offline Resilient System",
       desc: "Our clinical facilities run on Adams EMR, our custom platform designed to keep records accessible during internet or power interruptions.",
       icon: <WifiOff className="w-5 h-5 text-brand-emerald" />
     },
     {
       title: "Unified Patient Records",
-      desc: "Consultations, lab results, and prescriptions sync instantly across our network—eliminating lost files and long wait times.",
+      desc: "Consultations, lab results, and prescriptions sync instantly across our network eliminating lost files and long wait times.",
       icon: <Server className="w-5 h-5 text-brand-emerald" />
     },
     {
       title: "Streamlined Care",
-      desc: "Real-time data sharing allows our doctors, lab techs, and pharmacists to collaborate seamlessly on your treatment plan.",
+      desc: "Real time data sharing allows our doctors, lab techs, and pharmacists to collaborate seamlessly on your treatment plan.",
       icon: <ShieldCheck className="w-5 h-5 text-brand-emerald" />
     }
   ];
@@ -165,7 +165,7 @@ function DigitalBackbone() {
             Proprietary technology powering physical care.
           </h2>
           <p className="text-lg text-brand-charcoal/70 leading-relaxed font-light mb-10 max-w-xl">
-            We do not rely on fragmented, legacy software. Our entire network operates on a single, unified operating system engineered specifically for our clinical environments.
+            We do not rely on fragmented legacy software. Our entire network operates on a single unified operating system engineered specifically for our clinical environments.
           </p>
         </div>
 
@@ -196,16 +196,16 @@ function DigitalBackbone() {
 function ValueProposition() {
   const values = [
     {
-      title: "End-to-End Care",
-      desc: "Get consulted, tested, treated, and medicated—all within our unified care ecosystem."
+      title: "End to End Care",
+      desc: "Get consulted, tested, treated, and medicated all within our unified care ecosystem."
     },
     {
       title: "Zero Technical Bottlenecks",
-      desc: "Our custom tech stack ensures zero operational downtime, meaning faster check-ins and zero lost health data."
+      desc: "Our custom tech stack ensures zero operational downtime, meaning faster check ins and zero lost health data."
     },
     {
       title: "High Clinical Standards",
-      desc: "Managed by senior clinicians and experienced medical staff committed to quality, evidence-based care."
+      desc: "Managed by senior clinicians and experienced medical staff committed to quality, evidence based care."
     }
   ];
 
