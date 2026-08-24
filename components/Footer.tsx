@@ -11,25 +11,26 @@ export function Footer() {
             </span>
           </Link>
           <p className="text-white/60 text-sm leading-relaxed max-w-sm">
-            The operating system for African healthcare. Built for offline resilience, clinical speed, and integrated care.
+            Modern clinical facilities powered by a proprietary digital backbone. Elevating the standard of healthcare across Nigeria.
           </p>
         </div>
         
         <div>
-          <p className="font-mono text-[11px] tracking-widest uppercase text-white/40 mb-4">Platform</p>
+          <p className="font-mono text-[11px] tracking-widest uppercase text-white/40 mb-4">Services</p>
           <ul className="space-y-3">
-            <li><Link href="/emr" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Adams EMR</Link></li>
-            <li><Link href="/consult" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Adams Consult</Link></li>
-            <li><Link href="/rx" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Adams Rx</Link></li>
-          </ul>
+  <li><Link href="/clinics" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Outpatient Clinics</Link></li>
+  <li><Link href="/diagnostics" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Diagnostic Labs</Link></li>
+  <li><Link href="/dental" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Dental Offices</Link></li>
+  <li><Link href="/pharmacy" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Pharmacy Services</Link></li>
+</ul>
         </div>
 
         <div>
           <p className="font-mono text-[11px] tracking-widest uppercase text-white/40 mb-4">Company</p>
           <ul className="space-y-3">
             <li><Link href="/about" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">About Us</Link></li>
-            <li><Link href="/public-health" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Public Health</Link></li>
-            <li><Link href="/terms" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Terms of Service</Link></li>
+            <li><Link href="/careers" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Careers</Link></li>
+            <li><Link href="/contact" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Contact</Link></li>
             <li><Link href="/privacy" className="text-white/70 hover:text-brand-emerald text-sm transition-colors">Privacy Policy</Link></li>
           </ul>
         </div>

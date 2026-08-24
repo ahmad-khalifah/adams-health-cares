@@ -4,15 +4,15 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const LINKS = [
-  { href: "/platform", label: "Platform" },
-  { href: "/public-health", label: "Public Health" },
+  { href: "/facilities", label: "Facilities" },
+  { href: "/services", label: "Services" },
   { href: "/about", label: "Company" },
+  { href: "/careers", label: "Careers" },
 ];
 
 export function SiteNav() {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Close the mobile menu automatically if the viewport grows past mobile width
   useEffect(() => {
     const onResize = () => {
       if (window.innerWidth >= 768) setMenuOpen(false);
@@ -45,10 +45,10 @@ export function SiteNav() {
         </nav>
 
         <Link
-          href="/demo"
+          href="/book"
           className="hidden md:inline-block px-5 py-2.5 bg-brand-emerald text-white text-sm font-semibold rounded-md hover:bg-brand-emeraldLight transition-colors duration-200"
         >
-          Book a demo
+          Book a Consultation
         </Link>
 
         <button
@@ -67,7 +67,6 @@ export function SiteNav() {
         </button>
       </div>
 
-      {/* Mobile menu panel */}
       <div
         className={`md:hidden overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out ${
           menuOpen ? "max-h-80 opacity-100" : "max-h-0 opacity-0"
@@ -85,11 +84,11 @@ export function SiteNav() {
             </Link>
           ))}
           <Link
-            href="/demo"
+            href="/book"
             onClick={() => setMenuOpen(false)}
             className="mt-4 text-center px-5 py-3 bg-brand-emerald text-white text-sm font-semibold rounded-md hover:bg-brand-emeraldLight transition-colors"
           >
-            Book a demo
+            Book a Consultation
           </Link>
         </nav>
       </div>
