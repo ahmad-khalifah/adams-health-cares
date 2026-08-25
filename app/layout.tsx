@@ -25,7 +25,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Adams Health Cares",
   description:
-    "The record system built for how African clinics actually run — offline-capable EMR, virtual consults, and prescription tracking.",
+    "Modern outpatient clinics, diagnostic laboratories, dental offices, and pharmacy dispensaries powered by proprietary health technology.",
 };
 
 export default function RootLayout({

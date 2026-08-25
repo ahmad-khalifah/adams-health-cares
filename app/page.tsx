@@ -58,30 +58,27 @@ function NetworkBackdrop({ className = "" }: { className?: string }) {
 
 function Hero() {
   return (
-    <section className="relative bg-white overflow-hidden pt-32 sm:pt-40 pb-20 sm:pb-32 px-4 sm:px-6 md:px-10">
+    <section className="relative bg-white overflow-hidden pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 md:px-10">
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <HeroGraphic className="absolute -top-40 -right-40 w-[600px] h-[600px] text-brand-emerald" />
         <HeroGraphic className="absolute -bottom-60 -left-40 w-[800px] h-[800px] text-brand-charcoal" />
         <div className="absolute inset-0 bg-gradient-to-b from-white/40 via-transparent to-white" />
       </div>
       
-      <div className="relative z-10 max-w-5xl mx-auto text-center">
-        {/* Editorial Typography instead of a pill */}
-        <p className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-8">
+      <div className="relative z-10 max-w-4xl mx-auto text-center">
+        <p className="font-mono text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-6">
           Integrated Healthcare Delivery
         </p>
         
-        <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold text-brand-charcoal leading-[1.05] tracking-tight mb-8 max-w-5xl mx-auto">
+        {/* Adjusted typography scale and removed the SVG line */}
+        <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-brand-charcoal leading-[1.1] tracking-tight mb-6 max-w-4xl mx-auto">
           Driven by technology, <br className="hidden sm:block" /> built for{" "}
-          <span className="text-brand-emerald relative whitespace-nowrap">
-            patient care
-            <svg className="absolute -bottom-2 left-0 w-full h-3 text-brand-emerald/20" viewBox="0 0 100 12" preserveAspectRatio="none">
-              <path d="M0,10 Q50,0 100,10" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
-            </svg>
-          </span>.
+          <span className="text-brand-emerald">
+            patient care.
+          </span>
         </h1>
         
-        <p className="text-lg sm:text-xl md:text-2xl text-mist leading-relaxed max-w-3xl mx-auto mb-12 font-light">
+        <p className="text-base sm:text-lg md:text-xl text-mist leading-relaxed max-w-2xl mx-auto mb-10 font-light">
           We operate modern outpatient clinics, diagnostic laboratories, dental offices, and pharmacy dispensaries all powered by our proprietary, offline resilient healthcare operating system.
         </p>
         
@@ -140,22 +137,22 @@ function IntegratedServices() {
   ];
 
   return (
-    <section className="relative py-24 sm:py-32 px-4 sm:px-6 md:px-10 bg-paper overflow-hidden">
-      <div className="relative z-10 max-w-7xl mx-auto">
-        <div className="mb-20 sm:mb-28 max-w-3xl">
-          <p className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-4">
+    <section className="relative py-20 sm:py-28 px-4 sm:px-6 md:px-10 bg-paper overflow-hidden">
+      <div className="relative z-10 max-w-6xl mx-auto">
+        <div className="mb-16 sm:mb-24 max-w-2xl">
+          <p className="font-mono text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-4">
             Our Integrated Services
           </p>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-brand-charcoal tracking-tight leading-[1.1]">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-brand-charcoal tracking-tight leading-[1.1]">
             Comprehensive care across every discipline.
           </h2>
         </div>
 
-        <div className="space-y-24 sm:space-y-32">
+        <div className="space-y-20 sm:space-y-28">
           {services.map((s, idx) => (
-            <div key={s.title} className={`flex flex-col ${idx % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-10 lg:gap-20 items-center group`}>
+            <div key={s.title} className={`flex flex-col ${idx % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-8 lg:gap-16 items-center group`}>
               
-              <div className="w-full lg:w-1/2 relative h-[350px] sm:h-[450px] lg:h-[550px] rounded-[2rem] overflow-hidden shadow-2xl shadow-brand-charcoal/5 border border-line">
+              <div className="w-full lg:w-1/2 relative h-[300px] sm:h-[400px] lg:h-[450px] rounded-[1.5rem] overflow-hidden shadow-xl shadow-brand-charcoal/5 border border-line">
                 <div className="absolute inset-0 bg-brand-charcoal/5 z-10 group-hover:bg-transparent transition-colors duration-700" />
                 <Image 
                   src={s.image} 
@@ -166,22 +163,21 @@ function IntegratedServices() {
               </div>
 
               <div className="w-full lg:w-1/2 flex flex-col justify-center">
-                {/* Clean typographic lockup instead of a pill shape */}
-                <div className="flex items-center gap-3 mb-6 text-brand-emerald">
+                <div className="flex items-center gap-3 mb-5 text-brand-emerald">
                   {s.icon}
-                  <span className="font-mono text-[11px] sm:text-xs tracking-[0.2em] font-semibold uppercase">
+                  <span className="font-mono text-[10px] sm:text-[11px] tracking-[0.2em] font-semibold uppercase">
                     {s.focus}
                   </span>
                 </div>
                 
-                <h3 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-brand-charcoal mb-6 tracking-tight">
+                <h3 className="font-display text-2xl sm:text-3xl md:text-4xl font-semibold text-brand-charcoal mb-4 tracking-tight">
                   {s.title}
                 </h3>
-                <p className="text-lg sm:text-xl text-mist leading-relaxed font-light mb-10 max-w-lg">
+                <p className="text-base sm:text-lg text-mist leading-relaxed font-light mb-8 max-w-lg">
                   {s.desc}
                 </p>
                 
-                <Link href="/book" className="inline-flex items-center gap-2 text-brand-emerald font-semibold hover:text-brand-charcoal transition-colors duration-300 w-max border-b-2 border-brand-emerald/30 hover:border-brand-charcoal pb-1">
+                <Link href="/book" className="inline-flex items-center gap-2 text-brand-emerald font-semibold hover:text-brand-charcoal transition-colors duration-300 w-max border-b border-brand-emerald/30 hover:border-brand-charcoal pb-1 text-sm sm:text-base">
                   Explore services <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
@@ -216,36 +212,36 @@ function DigitalBackbone() {
   ];
 
   return (
-    <section className="relative py-24 sm:py-32 px-4 sm:px-6 md:px-10 bg-white overflow-hidden">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-[1fr_1fr] gap-16 lg:gap-24 items-center relative z-10">
+    <section className="relative py-20 sm:py-28 px-4 sm:px-6 md:px-10 bg-white overflow-hidden">
+      <div className="max-w-6xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-20 items-center relative z-10">
         
         <div className="relative">
           <NetworkBackdrop className="absolute -top-20 -left-20 w-[400px] h-[400px] text-brand-emerald pointer-events-none" />
           
           <div className="relative z-10">
-            <p className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-6">
+            <p className="font-mono text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-brand-emerald font-semibold mb-5">
               The Digital Backbone
             </p>
-            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-brand-charcoal leading-[1.1] tracking-tight mb-8">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-brand-charcoal leading-[1.1] tracking-tight mb-6">
               Proprietary technology powering physical care.
             </h2>
-            <p className="text-lg sm:text-xl text-mist leading-relaxed font-light max-w-xl">
+            <p className="text-base sm:text-lg text-mist leading-relaxed font-light max-w-lg">
               We do not rely on fragmented legacy software. Our entire network operates on a single unified operating system engineered specifically for our clinical environments.
             </p>
           </div>
         </div>
 
-        <div className="space-y-6 relative z-10">
+        <div className="space-y-4 sm:space-y-6 relative z-10">
           {features.map((f) => (
-            <div key={f.title} className="group flex gap-5 p-6 sm:p-8 bg-paper border border-line rounded-3xl hover:border-brand-emerald/30 transition-all duration-300">
+            <div key={f.title} className="group flex gap-4 p-5 sm:p-6 bg-paper border border-line rounded-2xl hover:border-brand-emerald/30 transition-all duration-300">
               <div className="mt-1 w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 border border-line shadow-sm group-hover:scale-110 transition-transform duration-300">
                 {f.icon}
               </div>
               <div>
-                <h3 className="font-display text-xl font-semibold text-brand-charcoal mb-2 tracking-tight">
+                <h3 className="font-display text-lg sm:text-xl font-semibold text-brand-charcoal mb-2 tracking-tight">
                   {f.title}
                 </h3>
-                <p className="text-mist leading-relaxed font-light">
+                <p className="text-sm sm:text-base text-mist leading-relaxed font-light">
                   {f.desc}
                 </p>
               </div>
@@ -277,28 +273,28 @@ function ValueProposition() {
   ];
 
   return (
-    <section className="py-24 sm:py-32 px-4 sm:px-6 md:px-10 bg-paper border-t border-line">
-      <div className="max-w-7xl mx-auto">
-        <p className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-mist font-semibold mb-16 text-center">
+    <section className="py-20 sm:py-28 px-4 sm:px-6 md:px-10 bg-paper border-t border-line">
+      <div className="max-w-6xl mx-auto">
+        <p className="font-mono text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-mist font-semibold mb-12 sm:mb-16 text-center">
           Why Patients & Health Partners Choose Us
         </p>
         
-        <div className="grid md:grid-cols-3 gap-12 lg:gap-16">
+        <div className="grid md:grid-cols-3 gap-10 lg:gap-14">
           {values.map((v, idx) => (
             <div key={v.title} className="relative group">
-              <div className="absolute -top-10 -left-6 text-[100px] font-display font-bold text-brand-emerald/5 pointer-events-none group-hover:-translate-y-2 group-hover:text-brand-emerald/10 transition-all duration-500">
+              <div className="absolute -top-8 -left-5 text-[80px] sm:text-[100px] font-display font-bold text-brand-emerald/5 pointer-events-none group-hover:-translate-y-2 group-hover:text-brand-emerald/10 transition-all duration-500">
                 0{idx + 1}
               </div>
               
               <div className="relative z-10">
-                <div className="flex items-center gap-4 mb-6">
-                  <span className="w-2 h-2 rounded-full bg-brand-emerald" />
+                <div className="flex items-center gap-4 mb-5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-brand-emerald" />
                   <span className="flex-1 h-px bg-line block" />
                 </div>
-                <h3 className="font-display text-2xl font-semibold text-brand-charcoal mb-4 tracking-tight">
+                <h3 className="font-display text-xl sm:text-2xl font-semibold text-brand-charcoal mb-3 tracking-tight">
                   {v.title}
                 </h3>
-                <p className="text-mist leading-relaxed font-light text-lg">
+                <p className="text-base text-mist leading-relaxed font-light">
                   {v.desc}
                 </p>
               </div>
@@ -314,26 +310,29 @@ function ValueProposition() {
 
 function CTA() {
   return (
-    <section className="relative bg-brand-charcoalDark py-24 sm:py-32 px-4 sm:px-6 md:px-10 text-center overflow-hidden">
-      {/* Stark, minimalist background - no glowing blurs, no grid lines */}
-      <div className="relative z-10 max-w-4xl mx-auto">
-        <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-white mb-8 tracking-tight leading-[1.1]">
+    <section className="relative bg-brand-charcoalDark py-20 sm:py-28 px-4 sm:px-6 md:px-10 text-center overflow-hidden">
+      <div className="absolute inset-0 pointer-events-none flex items-center justify-center">
+        <div className="w-full max-w-2xl h-[300px] bg-brand-emerald/10 blur-[100px] rounded-full" />
+      </div>
+
+      <div className="relative z-10 max-w-3xl mx-auto">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-white mb-6 tracking-tight leading-[1.1]">
           Modern Clinical Care <br className="hidden sm:block"/> Meeting Intelligent Health Tech.
         </h2>
-        <p className="text-lg sm:text-xl text-white/70 mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+        <p className="text-base sm:text-lg text-white/70 mb-10 max-w-xl mx-auto font-light leading-relaxed">
           Experience streamlined medical consultations, fast diagnostic testing, and secure digital health records across all our physical locations.
         </p>
         <div className="flex flex-col sm:flex-row justify-center gap-4">
           <Link
             href="/book"
-            className="group w-full sm:w-auto px-10 py-5 bg-brand-emerald text-white font-bold rounded-xl hover:bg-brand-emeraldLight transition-all duration-300 shadow-xl shadow-brand-emerald/20 flex items-center justify-center gap-2"
+            className="group w-full sm:w-auto px-8 py-4 bg-brand-emerald text-white font-bold rounded-xl hover:bg-brand-emeraldLight transition-all duration-300 shadow-xl shadow-brand-emerald/20 flex items-center justify-center gap-2"
           >
             Schedule a Visit
             <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </Link>
           <Link
             href="/partners"
-            className="w-full sm:w-auto px-10 py-5 border border-white/20 text-white font-medium rounded-xl hover:border-white/40 hover:bg-white/5 transition-all duration-300"
+            className="w-full sm:w-auto px-8 py-4 border border-white/20 text-white font-medium rounded-xl hover:border-white/40 hover:bg-white/5 transition-all duration-300"
           >
             Partner With Us
           </Link>
