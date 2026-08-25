@@ -9,21 +9,21 @@ export default function LocationsPage() {
       type: "General Practice & Specialist Care",
       address: "Abuja, Nigeria",
       hours: "Mon to Sat: 8:00 AM to 8:00 PM",
-      phone: "+234 800 000 0001",
+      phone: "+234 703 880 9399",
     },
     {
       name: "Adams Diagnostics",
       type: "Pathology & Imaging",
       address: "Abuja, Nigeria",
       hours: "24 Hours / 7 Days",
-      phone: "+234 800 000 0002",
+      phone: "+234 703 880 9399",
     },
     {
       name: "Adams Pharmacy",
       type: "Dispensary & Clinical Advice",
       address: "Abuja, Nigria",
       hours: "Mon to Sun: 8:00 AM to 10:00 PM",
-      phone: "+234 800 000 0003",
+      phone: "+234 703 880 9399",
     }
   ];
 
